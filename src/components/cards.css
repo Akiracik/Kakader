@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Kalam:wght@700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;600&display=swap');
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* KAKADER CARD IMAGE OVERLAY VERSION - RESPONSIVE */
+.kakader-card-image {
+  width: 100%;
+  max-width: 776px;
+  aspect-ratio: 776 / 492;
+  background-image: url('/kakader.png'); 
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  font-family: 'Kalam', 'Caveat', cursive;
+  container-type: inline-size;
+}
+
+/* Dynamic text positioning based on 776x492 original image */
+.dynamic-text {
+  position: absolute;
+  z-index: 2;
+  font-size: 5.4cqw; /* Responsive font size */
+  color: #1c1511; 
+  transform: rotate(-1deg);
+}
+
+/* Coordinates mapped to percentages for perfect scaling */
+.name-text { top: 62.5%; left: 28.35%; }
+.surname-text { top: 72.5%; left: 28.35%; }
+.no-text { top: 82.5%; left: 28.35%; }
+
+.photo-overlay {
+  position: absolute;
+  top: 55%;
+  right: 12%;
+  width: 17%;
+  height: 33%;
+  background: transparent;
+  transform: rotate(-3deg);
+  z-index: 2;
+  overflow: hidden;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.photo-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+/* MCLOVIN CARD */
+.mclovin-card {
+  width: 500px;
+  height: 315px;
+  background: #eef2f5;
+  background-image: linear-gradient(135deg, #eef2f5 0%, #c4d7e6 100%);
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  font-family: 'Arial', sans-serif;
+  color: #000;
+}
+
+.mclovin-header {
+  background: #113b63;
+  color: white;
+  text-align: center;
+  padding: 8px 0;
+  border-bottom: 4px solid #d32f2f;
+}
+
+.mclovin-header h2 {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.mclovin-header h3 {
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.mclovin-body {
+  display: flex;
+  padding: 15px;
+  gap: 20px;
+}
+
+.mclovin-photo-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.mclovin-photo {
+  width: 120px;
+  height: 150px;
+  background: white;
+  border: 1px solid #aaa;
+  overflow: hidden;
+}
+
+.mclovin-signature {
+  font-family: 'Caveat', cursive;
+  font-size: 28px;
+  color: #000;
+  margin-top: 10px;
+  border-bottom: 1px solid #000;
+  width: 140px;
+  text-align: center;
+  line-height: 0.8;
+}
+
+.mclovin-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.mclovin-id {
+  color: #d32f2f;
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.mclovin-name {
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.mclovin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.mclovin-label {
+  color: #d32f2f;
+  font-size: 11px;
+}
+
+/* FBI CARD IMAGE OVERLAY VERSION */
+.fbi-card-image {
+  width: 500px;
+  height: 315px;
+  background-image: url('/fbi.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  font-family: 'Arial', sans-serif;
+  color: #000;
+}
+
+.fbi-photo-overlay {
+  position: absolute;
+  top: 98px;
+  left: 45px;
+  width: 108px;
+  height: 138px;
+  background: transparent;
+  z-index: 3;
+  overflow: hidden;
+}
+
+.fbi-eraser {
+  position: absolute;
+  top: 112px;
+  left: 168px;
+  width: 250px;
+  height: 110px;
+  background-color: #dce4eb;
+  z-index: 1;
+  opacity: 0.95;
+  border-radius: 4px;
+}
+
+.fbi-dynamic-text {
+  position: absolute;
+  z-index: 2;
+  font-size: 11px;
+  font-weight: bold;
+  color: #000;
+  white-space: nowrap;
+  font-family: 'Arial', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+/* Updated coordinates for better vertical spacing */
+.fbi-name-text { top: 116px; left: 180px; }
+.fbi-title-text { top: 136px; left: 180px; }
+.fbi-dob-text { top: 155px; left: 180px; }
+.fbi-issue-text { top: 174px; left: 180px; }
+.fbi-exp-text { top: 194px; left: 180px; }
+.fbi-id-text { top: 213px; left: 180px; }
+
+.fbi-signature-text {
+  position: absolute;
+  top: 228px;
+  left: 185px;
+  z-index: 2;
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  color: #000;
+  transform: rotate(-2deg);
+}
+
+/* ILLUMINATI CARD */
+.illuminati-card {
+  width: 500px;
+  height: 315px;
+  background-color: #050505;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.8), inset 0 0 50px rgba(0, 255, 0, 0.1);
+  font-family: 'Courier Prime', monospace;
+  color: #0f0;
+  display: flex;
+  flex-direction: row;
+  border: 2px solid #0f0;
+}
+
+.illuminati-bg {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: radial-gradient(circle at center, rgba(0, 255, 0, 0.1) 0%, transparent 70%);
+  z-index: 1;
+}
+
+.illuminati-header {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  z-index: 2;
+}
+
+.illuminati-header h2 {
+  font-size: 28px;
+  letter-spacing: 10px;
+  margin: 0;
+  font-weight: bold;
+  text-shadow: 0 0 10px #0f0;
+}
+
+.illuminati-header h3 {
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin: 5px 0 0 0;
+  opacity: 0.8;
+}
+
+.illuminati-photo-area {
+  width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  padding-left: 20px;
+  margin-top: 40px;
+}
+
+.illuminati-triangle-wrapper {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.illuminati-triangle-svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  filter: drop-shadow(0 0 5px #0f0);
+}
+
+.illuminati-photo {
+  width: 90px;
+  height: 110px;
+  z-index: 2;
+  overflow: hidden;
+  border: 1px solid rgba(0, 255, 0, 0.5);
+  margin-top: 20px;
+}
+
+.illuminati-filter {
+  filter: sepia(1) hue-rotate(70deg) saturate(2) contrast(1.2) brightness(0.8);
+  mix-blend-mode: screen;
+}
+
+.illuminati-text {
+  color: #0f0;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.illuminati-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 2;
+  padding-right: 30px;
+  margin-top: 40px;
+}
+
+.illuminati-row {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.illuminati-label {
+  font-size: 10px;
+  opacity: 0.7;
+  letter-spacing: 2px;
+  margin-bottom: 3px;
+}
+
+.illuminati-value {
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+}
+
+.illuminati-barcode {
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  font-family: 'Arial', sans-serif;
+  font-size: 24px;
+  letter-spacing: -2px;
+  z-index: 2;
+  opacity: 0.8;
+}
